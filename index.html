@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для Насти ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Аудио -->
+    <audio id="bg-music" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Секция 1: Старт -->
+    <section id="section-start" class="section active">
+        <div class="content">
+            <h1 class="neon-title">У меня есть кое-что для тебя, Настя ❤️</h1>
+            <button id="btn-open" class="neon-btn">Открыть</button>
+        </div>
+    </section>
+
+    <!-- Секция 2: История -->
+    <section id="section-story" class="section">
+        <div class="content">
+            <div id="story-text" class="typewriter-text"></div>
+        </div>
+    </section>
+
+    <!-- Секция 3: Семья -->
+    <section id="section-family" class="section">
+        <div class="content">
+            <div id="family-text" class="typewriter-text"></div>
+        </div>
+    </section>
+
+    <!-- Секция 4: Галерея -->
+    <section id="section-gallery" class="section">
+        <div class="content">
+            <h2 class="section-title neon-text">Наши моменты</h2>
+            <div class="gallery-container">
+                <button id="gallery-prev" class="gallery-btn">❮</button>
+                <div class="image-wrapper">
+                    <img id="gallery-image" src="" alt="Фото">
+                    <div id="gallery-placeholder" class="placeholder">Фото</div>
+                </div>
+                <button id="gallery-next" class="gallery-btn">❯</button>
+            </div>
+            <p id="gallery-caption" class="gallery-caption"></p>
+            <button id="gallery-continue" class="neon-btn continue-btn">Далее</button>
+        </div>
+    </section>
+
+    <!-- Секция 5: Игра -->
+    <section id="section-game" class="section">
+        <div class="content">
+            <h2 class="section-title neon-text">Найди сердце</h2>
+            <p class="game-instruction">Найди карточку с сердцем 💖</p>
+            <div id="game-grid" class="game-grid"></div>
+            <p id="game-message" class="game-message"></p>
+        </div>
+    </section>
+
+    <!-- Секция 6: Финал -->
+    <section id="section-final" class="section">
+        <div class="content">
+            <h1 class="neon-title final-title">Я тебя люблю, Настя ❤️</h1>
+            <p class="final-subtitle">Спасибо тебе за всё. И это только начало нашей истории.</p>
+            <button id="btn-hearts" class="neon-btn secret-btn">Нажми ещё раз</button>
+        </div>
+    </section>
+
+    <!-- Контейнер для падающих сердечек -->
+    <div id="hearts-container" class="hearts-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

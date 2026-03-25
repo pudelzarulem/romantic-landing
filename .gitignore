@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.env
+venv/
+
+# Playwright
+playwright_test.py
+check.py
+check_ipv4.py
+diagnose.py
+test_page.py
+final_check.py
+
+# Скриншоты
+*.png
+screenshot*.png
+diagnostic_screenshot.png
+playwright_final.png
+
+# Node.js
+node_modules/
+server.js
+start-node.bat
+
+# Прочее
+*.log
+.DS_Store
+Thumbs.db
